@@ -1,0 +1,17 @@
+{
+  "app": {
+    "version": "0.1.0",
+    "notes": "First release.",
+    "windows_url": "https://github.com/NischaySai35/tetrobot-releases/releases/download/v0.1.0/Tetrobot-Setup-0.1.0.exe",
+    "windows_sha256": "",
+    "android_url": "https://github.com/NischaySai35/tetrobot-releases/releases/download/v0.1.0/tetrobot-0.1.0.apk",
+    "android_sha256": "",
+    "min_supported": "0.1.0"
+  },
+  "firmware": {
+    "hub":      {"version": "0.1.0", "url": "", "sha256": "", "size": 0},
+    "module":   {"version": "0.1.0", "url": "", "sha256": "", "size": 0},
+    "tip_cam":  {"version": "0.1.0", "url": "", "sha256": "", "size": 0},
+    "tip_lamp": {"version": "0.1.0", "url": "", "sha256": "", "size": 0}
+  }
+}
