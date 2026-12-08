@@ -1,17 +1,41 @@
 {
   "app": {
-    "version": "0.1.0",
-    "notes": "First release.",
-    "windows_url": "https://github.com/NischaySai35/tetrobot-releases/releases/download/v0.1.0/Tetrobot-Setup-0.1.0.exe",
-    "windows_sha256": "",
-    "android_url": "https://github.com/NischaySai35/tetrobot-releases/releases/download/v0.1.0/tetrobot-0.1.0.apk",
-    "android_sha256": "",
+    "version": "0.1.2",
+    "notes": "Readable error messages; the Firmware screen says why update info is missing. First release published to tetrobot-releases (Windows, Android, macOS, Linux).",
+    "windows_url": "https://github.com/NischaySai35/tetrobot-releases/releases/download/v0.1.2/Tetrobot-Setup-0.1.2.exe",
+    "windows_sha256": "9957da71c75acff525483c385905cacd0d14e4a05bbb4e671d50e1720e5d344f",
+    "android_url": "https://github.com/NischaySai35/tetrobot-releases/releases/download/v0.1.2/tetrobot-0.1.2.apk",
+    "android_sha256": "68971496fc66ae7b9044efc35287738bbe6ae39e2827339c421c44b2af796db4",
+    "macos_url": "https://github.com/NischaySai35/tetrobot-releases/releases/download/v0.1.2/Tetrobot-0.1.2-macos.dmg",
+    "macos_sha256": "af25d7fc41b817257b51d20dc3f43e336a43f295553ace7fda6beb0823cc666a",
+    "linux_url": "https://github.com/NischaySai35/tetrobot-releases/releases/download/v0.1.2/Tetrobot-0.1.2-x86_64.AppImage",
+    "linux_sha256": "cee265ec528024144f8b95822ad9f488fa876e119ac8881f27bd186bd51601ab",
     "min_supported": "0.1.0"
   },
   "firmware": {
-    "hub":      {"version": "0.1.0", "url": "", "sha256": "", "size": 0},
-    "module":   {"version": "0.1.0", "url": "", "sha256": "", "size": 0},
-    "tip_cam":  {"version": "0.1.0", "url": "", "sha256": "", "size": 0},
-    "tip_lamp": {"version": "0.1.0", "url": "", "sha256": "", "size": 0}
+    "hub": {
+      "version": "0.1.0",
+      "url": "",
+      "sha256": "",
+      "size": 0
+    },
+    "module": {
+      "version": "0.1.0",
+      "url": "",
+      "sha256": "",
+      "size": 0
+    },
+    "tip_cam": {
+      "version": "0.1.0",
+      "url": "",
+      "sha256": "",
+      "size": 0
+    },
+    "tip_lamp": {
+      "version": "0.1.0",
+      "url": "",
+      "sha256": "",
+      "size": 0
+    }
   }
 }
